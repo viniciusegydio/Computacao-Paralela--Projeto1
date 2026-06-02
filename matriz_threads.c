@@ -77,7 +77,6 @@ void multiplicar_paralelo(float *A, float *B, float *C, int n, int num_threads) 
 
     int linhas_por_thread = n / num_threads;
     int resto = n % num_threads;
-
     int linha_atual = 0;
 
     for (int i = 0; i < num_threads; i++) {
@@ -119,7 +118,6 @@ int main() {
 
     int tamanhos[] = {1000, 2000, 4000, 8000, 10000};
     int qtd_tamanhos = sizeof(tamanhos) / sizeof(tamanhos[0]);
-
     int threads[] = {2, 4, 8, 16};
     int qtd_threads = sizeof(threads) / sizeof(threads[0]);
 
